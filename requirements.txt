@@ -4,7 +4,7 @@ aiosignal==1.4.0
 altair==5.5.0
 annotated-doc==0.0.3
 annotated-types==0.7.0
-anyio==4.11.0
+anyio==4.14.2
 async-timeout==4.0.3
 attrs==25.4.0
 backoff==2.2.1
